@@ -30,7 +30,7 @@ export default function HomePage() {
   const filteredData = filterData();
 
   return (
-    <main className="min-h-screen flex flex-col items-center px-4 py-6 bg-gray-50">
+    <main className="min-h-screen flex flex-col items-center px-5 py-6 bg-gray-50">
       <div className="w-full max-w-5xl">
         <h1 className="text-3xl font-bold text-gray-900">
           Semester Mood Tracker
